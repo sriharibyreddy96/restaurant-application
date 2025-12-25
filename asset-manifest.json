@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/restaurant-application/static/css/main.9efe1116.css",
+    "main.js": "/restaurant-application/static/js/main.6aa59fb0.js",
+    "static/media/slider2.avif": "/restaurant-application/static/media/slider2.64fcbdd4fb1aa15ea15d.avif",
+    "static/media/Slider1.avif": "/restaurant-application/static/media/Slider1.ab89469bbf35abd283e3.avif",
+    "static/media/logo.jpg": "/restaurant-application/static/media/logo.e251c2e9a8cc419442d6.jpg",
+    "static/media/slider4.avif": "/restaurant-application/static/media/slider4.de7b5a25a6d69bc65472.avif",
+    "static/media/slider3.avif": "/restaurant-application/static/media/slider3.9e178cbc54047b2ac9f3.avif",
+    "static/media/slick.svg": "/restaurant-application/static/media/slick.2630a3e3eab21c607e21.svg",
+    "static/media/slick.eot": "/restaurant-application/static/media/slick.a4e97f5a2a64f0ab1323.eot",
+    "static/media/slick.ttf": "/restaurant-application/static/media/slick.c94f7671dcc99dce43e2.ttf",
+    "static/media/slick.woff": "/restaurant-application/static/media/slick.295183786cd8a1389865.woff",
+    "index.html": "/restaurant-application/index.html",
+    "main.9efe1116.css.map": "/restaurant-application/static/css/main.9efe1116.css.map",
+    "main.6aa59fb0.js.map": "/restaurant-application/static/js/main.6aa59fb0.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9efe1116.css",
+    "static/js/main.6aa59fb0.js"
+  ]
+}
