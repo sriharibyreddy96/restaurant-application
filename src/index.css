@@ -1,0 +1,14 @@
+:root {
+  --primary-color: #0000FF;
+  --secondary-color: #00BFFF;
+  --background-color: #000;
+  --text-color: #fff;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+

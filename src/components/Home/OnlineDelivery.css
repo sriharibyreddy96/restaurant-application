@@ -1,0 +1,114 @@
+.delivery-section {
+    background: #000;
+    color: white;
+    padding: 60px 20px;
+    animation: fadeIn 1s ease-in;
+  }
+  
+  .delivery-title {
+    text-align: center;
+    color: #00bfff;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    text-shadow: 2px 2px 4px #0000ff;
+  }
+  
+  .delivery-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+  
+  .delivery-card {
+    flex: 1;
+    min-width: 280px;
+    background-color: #111;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s;
+  }
+  
+  .delivery-card:hover {
+    transform: translateY(-10px);
+  }
+  
+  .delivery-icon {
+    width: 60px;
+    height: auto;
+    margin-bottom: 20px;
+  }
+  
+  .delivery-card h3 {
+    color: #00bfff;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+  }
+  
+  .delivery-card ul {
+    list-style: none;
+    padding: 0;
+    font-size: 1rem;
+  }
+  
+  .delivery-card li {
+    margin-bottom: 10px;
+    padding-left: 16px;
+    position: relative;
+  }
+  
+  .delivery-card li::before {
+    content: '✔';
+    position: absolute;
+    left: 0;
+    color: #00bfff;
+  }
+  
+  /* Brand colors */
+  .swiggy {
+    border-left: 6px solid #fc8019;
+  }
+  
+  .zomato {
+    border-left: 6px solid #e23744;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Tablet & smaller screens */
+  @media (max-width: 1024px) {
+    .delivery-container {
+      flex-direction: row;
+    }
+  
+    .delivery-card {
+      flex: 0 0 48%;
+    }
+  }
+  
+  /* Mobile view */
+  @media (max-width: 600px) {
+    .delivery-container {
+      flex-direction: column;
+    }
+  
+    .delivery-card {
+      width: 100%;
+      margin-bottom: 20px;
+    }
+  
+    .delivery-title {
+      font-size: 2rem;
+    }
+  }
+  
